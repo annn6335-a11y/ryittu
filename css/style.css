@@ -196,7 +196,7 @@ button:focus-visible {
 }
 
 .hero-image {
-    background-image: url("../images/hero-roses.png");
+    background-image: url("../public/assets/images/hero-roses.png");
     background-position: center 54%;
     background-size: cover;
     animation: hero-reveal 900ms ease-out both;

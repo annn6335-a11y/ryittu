@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#f3efe9"/>
+  <rect x="1" y="1" width="638" height="478" fill="none" stroke="#ded5c9" stroke-width="2"/>
+  <path d="M253 171h134v161H253z" fill="#e8dfd3" stroke="#9e8975" stroke-width="4"/>
+  <path d="M278 143h84v28h-84zM291 117h58v26h-58z" fill="#c6a575"/>
+  <path d="M276 205h88v70h-88z" fill="#faf8f4" stroke="#c6b7a4" stroke-width="2"/>
+  <text x="320" y="237" fill="#624f3d" font-family="Georgia,serif" font-size="17" letter-spacing="3" text-anchor="middle">VELORIA</text>
+  <text x="320" y="258" fill="#8d7a66" font-family="Arial,sans-serif" font-size="10" letter-spacing="2" text-anchor="middle">GIFT &amp; FRAGRANCE</text>
+</svg>

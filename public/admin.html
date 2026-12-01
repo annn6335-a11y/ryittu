@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="th">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="csrf-token" content="c7554c0cdbd97f771de2d0b788d5a3fc8f619ee2322fde23e5bf9afe186be751">
+	<title>ภาพรวมร้านค้า | VELORIA Admin</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin-page">
+	<div class="admin-shell">
+		<aside class="admin-sidebar">
+			<a class="admin-brand" href="?page=admin"><span>VELORIA</span><small>FRAGRANCE HOUSE</small></a>
+			<p class="sidebar-caption">จัดการร้านค้า</p>
+			<nav aria-label="เมนูผู้ดูแลระบบ">
+				<a class="is-active" href="?page=admin"><span>▦</span> ภาพรวม</a>
+				<a class="" href="?page=admin&amp;section=products"><span>◇</span> สินค้า</a>
+				<a class="" href="?page=admin&amp;section=orders"><span>▤</span> คำสั่งซื้อ</a>
+			</nav>
+			<div class="sidebar-bottom">
+				<a href="?">← กลับไปหน้าร้าน</a>
+				<form method="post" action="?page=admin">
+					<input type="hidden" name="csrf_token" value="c7554c0cdbd97f771de2d0b788d5a3fc8f619ee2322fde23e5bf9afe186be751">
+					<input type="hidden" name="admin_action" value="logout">
+					<button type="submit">ออกจากระบบ</button>
+				</form>
+			</div>
+		</aside>
+
+		<main class="admin-main">
+			<header class="admin-topbar">
+				<div><p>VELORIA / ADMIN</p><h1>ภาพรวมร้านค้า</h1></div>
+				<span class="admin-user"><span aria-hidden="true">●</span> ผู้ดูแลระบบ</span>
+				<form class="topbar-logout" method="post" action="?page=admin">
+					<input type="hidden" name="csrf_token" value="c7554c0cdbd97f771de2d0b788d5a3fc8f619ee2322fde23e5bf9afe186be751"><input type="hidden" name="admin_action" value="logout">
+					<button class="admin-button admin-button-muted" type="submit">ออกจากระบบ</button>
+				</form>
+			</header>
+
+						
+							<section class="metric-grid" aria-label="สรุปภาพรวมร้านค้า">
+					<article class="metric-card"><span class="metric-icon">฿</span><p>ยอดขายรวม</p><strong>฿0</strong><small>ไม่รวมคำสั่งซื้อที่ยกเลิก</small></article>
+					<article class="metric-card"><span class="metric-icon">▤</span><p>คำสั่งซื้อทั้งหมด</p><strong>0</strong><small>รายการ</small></article>
+					<article class="metric-card"><span class="metric-icon">◷</span><p>รอจัดส่ง</p><strong>0</strong><small>รายการ</small></article>
+					<article class="metric-card"><span class="metric-icon">◇</span><p>สินค้าในร้าน</p><strong>15</strong><small>รายการ</small></article>
+				</section>
+				<section class="admin-panel">
+					<div class="panel-heading"><div><p class="panel-eyebrow">LATEST ACTIVITY</p><h2>คำสั่งซื้อล่าสุด</h2></div><a class="admin-text-link" href="?page=admin&amp;section=orders">ดูคำสั่งซื้อทั้งหมด →</a></div>
+					<div class="table-scroll">
+						<table class="admin-table">
+							<thead><tr><th>เลขที่คำสั่งซื้อ</th><th>ลูกค้า</th><th>วันที่สั่ง</th><th>ยอดรวม</th><th>สถานะ</th></tr></thead>
+							<tbody>
+																	<tr><td class="table-empty" colspan="5">ยังไม่มีคำสั่งซื้อ</td></tr>
+															</tbody>
+						</table>
+					</div>
+				</section>
+					</main>
+	</div>
+</body>
+</html>
